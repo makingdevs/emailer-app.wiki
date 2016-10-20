@@ -2,13 +2,17 @@
 
 ```javascript
 {
-  "configMail.hostname" : "smtp.gmail.com",
-  "configMail.port" : 587,
-  "configMail.starttls" : "REQUIRED",
-  "configMail.username" : "youremail@domain.com",
-  "configMail.password" : "password",
-  "mongo.uri" : "mongodb://localhost:27017",
-  "mongo.db" : "databaseName"
+  "mail" : {
+    "hostname" : "smtp.gmail.com",
+    "port" : 587,
+    "starttls" : "REQUIRED",
+    "username" : "vonbertallanfylol@gmail.com",
+    "password" : "Upiicsa2013"
+  },
+  "mongo" : {
+    "uri" : "mongodb://localhost:27017",
+    "db" : "emailerDevelop"
+  }
 }
 ```
 
