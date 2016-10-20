@@ -1,5 +1,7 @@
 ## Configuration for the app
 
+Should be exist a file named _conf.json_, and should be ignored.
+
 ```javascript
 {
   "mail" : {
