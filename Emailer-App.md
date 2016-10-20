@@ -12,10 +12,11 @@ Should be exist a file named _conf.json_, and should be ignored.
     "password" : "password"
   },
   "mongo" : {
-    "uri" : "mongodb://localhost:27017",
-    "db" : "db_name"
+    "connection_string" : "mongodb://localhost:27017",
+    "db_name" : "emailerDevelop"
   }
 }
+
 ```
 
 Run with:
