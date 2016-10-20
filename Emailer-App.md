@@ -8,12 +8,12 @@ Should be exist a file named _conf.json_, and should be ignored.
     "hostname" : "smtp.gmail.com",
     "port" : 587,
     "starttls" : "REQUIRED",
-    "username" : "vonbertallanfylol@gmail.com",
-    "password" : "Upiicsa2013"
+    "username" : "user@gmail.com",
+    "password" : "password"
   },
   "mongo" : {
     "uri" : "mongodb://localhost:27017",
-    "db" : "emailerDevelop"
+    "db" : "db_name"
   }
 }
 ```
