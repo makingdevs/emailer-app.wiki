@@ -14,6 +14,10 @@ Should be exist a file named _conf.json_, and should be ignored.
   "mongo" : {
     "connection_string" : "mongodb://localhost:27017",
     "db_name" : "emailerDevelop"
+  },
+  "server": {
+    "baseUrl" : "http://localhost:8000",
+    "fromEmail" : "user@gmail.com"
   }
 }
 
